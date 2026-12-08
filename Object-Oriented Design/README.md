@@ -1,18 +1,18 @@
-COURSE SYLLABUS
+# COURSE SYLLABUS
 
 Course Name: Object-oriented Design <br>
 Course Code: 14354 <br>
-Credits: 5 <br>
+Credits: 4 <br>
 Level: (for 3rd-year students) <br>
 
-Time Allocation:
+## Time Allocation:
 + Lectures: 45 periods
 + Laboratory practice, practical sessions: 30 periods
 + Instructor in Charge: M.Sc. Nguyen Duc Thanh
 + Department: Software Engineering     
 + Faculty: Information Technology
 
-Course Objectives:
+## Course Objectives:
 Upon completing the course, students are able to:
 + Provide students with fundamental and necessary knowledge of object-oriented design.
 + Provide students with essential knowledge of design patterns and how to apply them.
@@ -22,7 +22,7 @@ Brief Course Description: <br>
 Prerequisite or related courses: Programming B <br>
 Detailed Content Distributed by Curriculum and Corresponding Periods: <br>
 
-A. Theory: <br>
+## A. Theory: <br>
 Part 1: Overview (3 periods)
 +  Software development lifecycle.
 + Software life.
@@ -66,7 +66,7 @@ Part 7: Important Design Patterns (9 periods)
 
 Part 8: Student Project Presentations (9 periods)
 
-B. Practical Work: (30 periods)
+## B. Practical Work: (30 periods)
 Students will work in groups. Each group of 3 to 4 students will choose a project to implement throughout the course. Practical sessions will be used to guide students in project execution. Practical content includes:
 + Choosing a topic, defining requirements, and analyzing the problem (5 periods).
 + Identifying classes, class responsibilities, and relationships between classes (class diagram and sequence/collaboration diagram), identifying subsystems (10 periods).
