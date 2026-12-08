@@ -39,11 +39,7 @@ Part 2: Basic Concepts in Object-Oriented Design (6 periods)
 + Interface.
 + Subsystem.
 + Client – Server.
-+ Relationships: Association, Aggregation, Composition <br>
-+ Multiplicity and directionality
-+ Dependency
-+ Generalization
-+ Realization
++ Relationships: Association, Aggregation, Composition, Multiplicity and directionality, Dependency, Generalization, Realization
 
 Part 3: Identifying Classes (6 periods)
 + Guidelines for identifying classes.
