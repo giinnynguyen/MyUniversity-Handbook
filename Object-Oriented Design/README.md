@@ -20,8 +20,8 @@ Upon completing the course, students are able to:
 
 Brief Course Description: <br>
 Prerequisite or related courses: Programming B <br>
-Detailed Content Distributed by Curriculum and Corresponding Periods: <br>
 
+Detailed Content Distributed by Curriculum and Corresponding Periods: <br>
 ## A. Theory: <br>
 Part 1: Overview (3 periods)
 +  Software development lifecycle.
